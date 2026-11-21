@@ -53,7 +53,7 @@ class Carrusel {
             src: fotografias[this.actual].url,
             alt: fotografias[this.actual].titulo
         }));
-        $("main").append(articulo);
+        $("main > h2").after(articulo);
 
         setInterval(this.cambiarFotografia.bind(this, fotografias), 3000);
     }
