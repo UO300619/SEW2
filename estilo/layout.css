@@ -98,7 +98,7 @@ search {
     justify-self: end;
     padding: 0.5em;
     margin: 1em 1em 1em 0;
-    border: 1px solid var(--color-principal);
+    border: 1px solid var(--color-principal); /*ADVERTENCIA: variable --color-principal definida en estilo.css; el validador no comprueba estáticamente las variables CSS */
 }
 
 /* Especificidad: 003 */
@@ -125,6 +125,11 @@ footer {
 /* Especificidad: 002 */
 footer > p {
     margin: 0;
+}
+
+/* Especificidad: 003 */
+main > section > div {
+    height: 45em;
 }
 
 /* ***************************************/
@@ -223,6 +228,11 @@ footer > p {
 
     /* Especificidad: 003 */
     article h2 + img {
+        width: 100%;
+    }
+
+    /* Especificidad: 003 */
+    main > section > div {
         width: 100%;
     }
 }

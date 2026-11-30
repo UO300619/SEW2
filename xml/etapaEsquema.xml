@@ -20,16 +20,16 @@
     </referencias>
 
     <imagenes>
-        <imagen url="../multimedia/salida.jpeg">Salida de la etapa en Falset, Costa Daurada</imagen>
-        <imagen url="../multimedia/llegada.jpg">Llegada de la etapa en Roquetes, Terres de l'Ebre</imagen>
+        <imagen url="multimedia/salida.jpeg">Salida de la etapa en Falset, Costa Daurada</imagen>
+        <imagen url="multimedia/llegada.jpeg">Llegada de la etapa en Roquetes, Terres de l'Ebre</imagen>
     </imagenes>
 
     <videos>
-        <video url="../multimedia/salidaEtapa.mp4">Resumen de la etapa 5 de la Vuelta a España 2026</video>
+        <video url="multimedia/salidaEtapa.mp4">Resumen de la etapa 5 de la Vuelta a España 2026</video>
     </videos>
 
     <podcasts>
-        <podcast url="../multimedia/analisisEtapa5.mp3">Análisis y debate sobre la etapa 5</podcast>
+        <podcast url="multimedia/analisisEtapa5.mp3">Análisis y debate sobre la etapa 5</podcast>
     </podcasts>
 
     <origen>
