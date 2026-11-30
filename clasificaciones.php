@@ -6,7 +6,7 @@
     <title>LaVuelta2026: Clasificaciones</title>
 
     <meta name="author" content="Enol Ruiz Barcala" />
-    <meta name="description" content="Documento clasificaciones.html del proyecto LaVuelta2026" />
+    <meta name="description" content="Documento clasificaciones.php del proyecto LaVuelta2026" />
 
     <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
 
@@ -31,16 +31,20 @@
             <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
             <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
             <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
-            <a href="clasificaciones.html" aria-current="page" title="Clasificaciones de LaVuelta2026">Clasificaciones</a>
+            <a href="clasificaciones.php" aria-current="page" title="Clasificaciones de LaVuelta2026">Clasificaciones</a>
             <a href="juegos.html" title="Juegos sobre LaVuelta2026">Juegos</a>
             <a href="ayuda.html" title="Ayuda para usar el sitio web">Ayuda</a>
         </nav>
     </header>
 
-    <search aria-label="Buscador">
-        <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
-    </search>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />Admin</a>
+    </div>
 
     <nav aria-label="migas">
         <ol>
