@@ -146,6 +146,11 @@ main > section > div {
     margin: 0 1em;
 }
 
+/* Especificidad: 001 */
+pre {
+    overflow: auto;
+}
+
 /* ***************************************/
 /*   Adaptabilidad: tabletas (<=1024px)  */
 /* ***************************************/
