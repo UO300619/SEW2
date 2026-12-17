@@ -86,7 +86,7 @@ class Etapa {
 
         const lista = $("<ul></ul>");
         lista.append($("<li></li>").text("Longitud: " + longitud.text() + " " + longitud.attr("unidad")));
-        lista.append($("<li></li>").text("Desnivel: " + desnivel.text() + " " + desnivel.attr("unidad")));
+        lista.append($("<li></li>").text("Desnivel positivo: " + desnivel.text() + " " + desnivel.attr("unidad")));
         lista.append($("<li></li>").text("Tiempo del ganador: " + this.formatearDuracion($("tiempoGanador", this.xml).text())));
         lista.append($("<li></li>").text("Coordenadas de la salida: " + this.formatearCoordenada($("origen > coordenada", this.xml))));
         lista.append($("<li></li>").text("Coordenadas de la meta: " + this.formatearCoordenada($("meta > coordenada", this.xml))));
