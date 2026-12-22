@@ -237,6 +237,11 @@ pre {
         grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
     }
 
+    /* Especificidad: 002 */
+    header > h1 {
+        font-size: 1.6em;
+    }
+
     /* Especificidad: 003 */
     article h2 + img {
         width: 100%;
