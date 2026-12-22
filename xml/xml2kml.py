@@ -127,13 +127,7 @@ class Etapa(object):
         n = len(coordenadas)
         if n <= maximo:
             return coordenadas
-        indices = sorted({round(i * (n - 1) / (maximo - 1)) for i in range(maximo)})#Si hay más del máximo (30), elige maximo puntos repartidos por igual con esta línea
-
-
-
-
-
-        v 
+        indices = sorted({round(i * (n - 1) / (maximo - 1)) for i in range(maximo)})  # Si hay más de 'maximo' puntos, elige 'maximo' puntos repartidos por igual
         return [coordenadas[i] for i in indices]
 
 

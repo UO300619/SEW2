@@ -4,20 +4,14 @@
   <text x="550" y="32" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" style="font-weight: bold">Altimetría - Etapa 5: Falset. Costa Daurada - Roquetes. Terres de l'Ebre</text>
   <line x1="80" y1="370" x2="1060" y2="370" stroke="#d0d0d0" stroke-width="1" />
   <text x="72" y="374" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">0</text>
-  <line x1="80" y1="327.14" x2="1060" y2="327.14" stroke="#d0d0d0" stroke-width="1" />
-  <text x="72" y="331.14" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">100</text>
-  <line x1="80" y1="284.29" x2="1060" y2="284.29" stroke="#d0d0d0" stroke-width="1" />
-  <text x="72" y="288.29" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">200</text>
-  <line x1="80" y1="241.43" x2="1060" y2="241.43" stroke="#d0d0d0" stroke-width="1" />
-  <text x="72" y="245.43" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">300</text>
-  <line x1="80" y1="198.57" x2="1060" y2="198.57" stroke="#d0d0d0" stroke-width="1" />
-  <text x="72" y="202.57" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">400</text>
-  <line x1="80" y1="155.71" x2="1060" y2="155.71" stroke="#d0d0d0" stroke-width="1" />
-  <text x="72" y="159.71" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">500</text>
-  <line x1="80" y1="112.86" x2="1060" y2="112.86" stroke="#d0d0d0" stroke-width="1" />
-  <text x="72" y="116.86" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">600</text>
+  <line x1="80" y1="295" x2="1060" y2="295" stroke="#d0d0d0" stroke-width="1" />
+  <text x="72" y="299" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">100</text>
+  <line x1="80" y1="220" x2="1060" y2="220" stroke="#d0d0d0" stroke-width="1" />
+  <text x="72" y="224" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">200</text>
+  <line x1="80" y1="145" x2="1060" y2="145" stroke="#d0d0d0" stroke-width="1" />
+  <text x="72" y="149" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">300</text>
   <line x1="80" y1="70" x2="1060" y2="70" stroke="#d0d0d0" stroke-width="1" />
-  <text x="72" y="74" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">700</text>
+  <text x="72" y="74" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end">400</text>
   <text x="22" y="220" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" transform="rotate(-90 22 220)">Altitud (m)</text>
   <line x1="80" y1="370" x2="80" y2="376" stroke="black" stroke-width="1" />
   <text x="80" y="390" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">0</text>
@@ -38,17 +32,17 @@
   <line x1="984.79" y1="370" x2="984.79" y2="376" stroke="black" stroke-width="1" />
   <text x="984.79" y="390" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">160</text>
   <text x="570" y="410" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle">Distancia (km)</text>
-  <polyline points="80.00,220.00 83.40,214.00 110.64,245.71 119.02,253.86 144.45,275.71 200.92,348.57 272.54,355.00 301.52,331.43 420.97,309.14 463.31,367.86 522.77,368.71 590.98,369.57 625.14,369.57 712.22,365.71 790.64,361.43 795.61,365.71 879.02,357.14 910.30,305.71 939.59,100.00 1031.50,358.86 1039.31,361.43 1057.48,364.00 1060.00,366.10 1060.00,370.00 80.00,370.00 80.00,220.00" stroke="#b22222" fill="#e8c9a0" stroke-width="2" stroke-linejoin="round" />
-  <line x1="617.22" y1="369.57" x2="617.22" y2="370" stroke="#e6b800" stroke-width="1.5" stroke-dasharray="5,3" />
-  <circle cx="617.22" cy="369.57" r="5" fill="#e6b800" stroke="black" />
-  <text x="621.22" y="428" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" transform="rotate(90 621.22 428)">Control de Amposta (95 km)</text>
-  <line x1="728.62" y1="364.82" x2="728.62" y2="370" stroke="#1f6fd1" stroke-width="1.5" stroke-dasharray="5,3" />
-  <circle cx="728.62" cy="364.82" r="5" fill="#1f6fd1" stroke="black" />
+  <polyline points="80.00,167.50 81.70,97.00 94.70,152.50 98.66,166.75 111.10,205.00 166.52,337.00 229.29,343.75 254.74,302.50 359.92,252.25 409.68,360.25 442.48,367.75 479.80,362.50 500.73,369.25 553.88,362.50 652.84,362.50 657.93,362.50 728.62,358.75 841.15,257.50 919.19,84.25 1026.64,350.50 1035.68,355.00 1057.17,359.50 1060.00,351.25 1060.00,370.00 80.00,370.00 80.00,167.50" stroke="#b22222" fill="#e8c9a0" stroke-width="2" stroke-linejoin="round" />
+  <line x1="553.88" y1="362.5" x2="553.88" y2="370" stroke="#e6b800" stroke-width="1.5" stroke-dasharray="5,3" />
+  <circle cx="553.88" cy="362.5" r="5" fill="#e6b800" stroke="black" />
+  <text x="557.88" y="428" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" transform="rotate(90 557.88 428)">Control de Amposta (83.8 km)</text>
+  <line x1="728.62" y1="358.75" x2="728.62" y2="370" stroke="#1f6fd1" stroke-width="1.5" stroke-dasharray="5,3" />
+  <circle cx="728.62" cy="358.75" r="5" fill="#1f6fd1" stroke="black" />
   <text x="732.62" y="428" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" transform="rotate(90 732.62 428)">Sprint intermedio de Tivenys (114.7 km)</text>
-  <line x1="728.62" y1="364.82" x2="728.62" y2="370" stroke="#1f6fd1" stroke-width="1.5" stroke-dasharray="5,3" />
-  <circle cx="728.62" cy="364.82" r="5" fill="#1f6fd1" stroke="black" />
+  <line x1="728.62" y1="358.75" x2="728.62" y2="370" stroke="#1f6fd1" stroke-width="1.5" stroke-dasharray="5,3" />
+  <circle cx="728.62" cy="358.75" r="5" fill="#1f6fd1" stroke="black" />
   <text x="748.62" y="428" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" transform="rotate(90 748.62 428)">Sprint bonificado de Tivenys (114.7 km)</text>
-  <line x1="919.19" y1="243.27" x2="919.19" y2="370" stroke="#2e9e3e" stroke-width="1.5" stroke-dasharray="5,3" />
-  <circle cx="919.19" cy="243.27" r="5" fill="#2e9e3e" stroke="black" />
+  <line x1="919.19" y1="84.25" x2="919.19" y2="370" stroke="#2e9e3e" stroke-width="1.5" stroke-dasharray="5,3" />
+  <circle cx="919.19" cy="84.25" r="5" fill="#2e9e3e" stroke="black" />
   <text x="923.19" y="428" fill="black" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" transform="rotate(90 923.19 428)">Puerto de Paüls (148.4 km)</text>
 </svg>

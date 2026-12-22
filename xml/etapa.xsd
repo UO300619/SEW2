@@ -72,6 +72,15 @@
 		</xs:restriction>
 	</xs:simpleType>
 
+	<xs:simpleType name="tipoEtapaTipo">
+		<xs:restriction base="xs:NMTOKEN">
+			<xs:enumeration value="llana" />
+			<xs:enumeration value="mediaMontana" />
+			<xs:enumeration value="montana" />
+			<xs:enumeration value="contrarrelojIndividual" />
+			<xs:enumeration value="contrarrelojEquipos" />
+		</xs:restriction>
+	</xs:simpleType>
 	<xs:simpleType name="tipoHitoTipo">
 		<xs:restriction base="xs:NMTOKEN">
 			<xs:enumeration value="puertoMontana" />
@@ -153,6 +162,13 @@
 		</xs:sequence>
 	</xs:complexType>
 
+	<xs:complexType name="puntoAnonimoTipo">
+		<xs:sequence>
+			<xs:element name="coordenada" type="coordenadaTipo" />
+		</xs:sequence>
+		<xs:attribute name="nombre" type="textoNoVacio" />
+		<xs:attribute name="distancia" type="distanciaHitoTipo" use="required" />
+	</xs:complexType>
 	<xs:complexType name="hitoTipo">
 		<xs:sequence>
 			<xs:element name="coordenada" type="coordenadaTipo" />
@@ -184,32 +200,32 @@
 				<xs:element name="desnivel" type="medidaDesnivel" />
 				<xs:element name="ciudadInicio" type="textoNoVacio" />
 				<xs:element name="ciudadFin" type="textoNoVacio" />
-				<xs:element name="tipoEtapa" type="textoNoVacio" />
+				<xs:element name="tipoEtapa" type="tipoEtapaTipo" />
 				<xs:element name="referencias">
 					<xs:complexType>
 						<xs:sequence>
-							<xs:element name="referencia" type="enlaceTipo" minOccurs="1" maxOccurs="unbounded" />
+							<xs:element name="referencia" type="enlaceTipo" minOccurs="3" maxOccurs="unbounded" />
 						</xs:sequence>
 					</xs:complexType>
 				</xs:element>
 				<xs:element name="imagenes">
 					<xs:complexType>
 						<xs:sequence>
-							<xs:element name="imagen" type="enlaceTipo" minOccurs="1" maxOccurs="unbounded" />
+							<xs:element name="imagen" type="enlaceTipo" minOccurs="1" maxOccurs="5" />
 						</xs:sequence>
 					</xs:complexType>
 				</xs:element>
 				<xs:element name="videos">
 					<xs:complexType>
 						<xs:sequence>
-							<xs:element name="video" type="enlaceTipo" minOccurs="1" maxOccurs="unbounded" />
+							<xs:element name="video" type="enlaceTipo" minOccurs="1" maxOccurs="3" />
 						</xs:sequence>
 					</xs:complexType>
 				</xs:element>
 				<xs:element name="podcasts">
 					<xs:complexType>
 						<xs:sequence>
-							<xs:element name="podcast" type="enlaceTipo" minOccurs="1" maxOccurs="unbounded" />
+							<xs:element name="podcast" type="enlaceTipo" minOccurs="1" maxOccurs="3" />
 						</xs:sequence>
 					</xs:complexType>
 				</xs:element>
@@ -225,7 +241,7 @@
 				<xs:element name="puntos">
 					<xs:complexType>
 						<xs:sequence>
-							<xs:element name="punto" type="puntoGeograficoTipo" minOccurs="0" maxOccurs="unbounded" />
+							<xs:element name="punto" type="puntoAnonimoTipo" minOccurs="0" maxOccurs="unbounded" />
 						</xs:sequence>
 					</xs:complexType>
 				</xs:element>

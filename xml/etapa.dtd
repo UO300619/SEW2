@@ -64,6 +64,9 @@
 
 <!ELEMENT puntos (punto*)>
 <!ELEMENT punto (coordenada)>
+<!ATTLIST punto
+          nombre    CDATA #IMPLIED
+          distancia CDATA #REQUIRED>
 
 <!ELEMENT persona (#PCDATA)>
 <!ATTLIST persona diferencia CDATA #IMPLIED>

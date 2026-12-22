@@ -9,13 +9,15 @@ class Svg(object):
 
     ESPACIO_SVG = "http://www.w3.org/2000/svg"
 
-    def __init__(self, ancho, alto):
+    def __init__(self, ancho, alto, anchoVisual):
 
+        # viewBox con las dimensiones del dibujo; width y height con el tamaño en pantalla (P10)
+        altoVisual = round(alto * anchoVisual / ancho, 2)
         self.raiz = ET.Element('svg',
                                xmlns=self.ESPACIO_SVG,
                                version="2.0",
-                               width=str(ancho),
-                               height=str(alto),
+                               width=self._n(anchoVisual),
+                               height=self._n(altoVisual),
                                viewBox="0 0 {} {}".format(ancho, alto))
 
     def addRect(self, x, y, width, height, fill, strokeWidth, stroke):
@@ -76,7 +78,6 @@ class Etapa(object):
 
 
     NAMESPACES = {'u': 'http://www.uniovi.es'}
-    RADIO_TIERRA_KM = 6371.0
 
     def __init__(self, archivoXML):
 
@@ -102,31 +103,17 @@ class Etapa(object):
 
         return float(self.raiz.find('./u:longitud', self.NAMESPACES).text)
 
-    def _haversine(self, p1, p2):
-
-        lon1, lat1, lon2, lat2 = map(math.radians, (p1[0], p1[1], p2[0], p2[1]))
-        a = (math.sin((lat2 - lat1) / 2) ** 2 +
-             math.cos(lat1) * math.cos(lat2) * math.sin((lon2 - lon1) / 2) ** 2)
-        return 2 * self.RADIO_TIERRA_KM * math.asin(math.sqrt(a))
-
     def getPerfil(self):
 
-        xpaths = ['./u:origen/u:coordenada',
-                  './u:puntos/u:punto/u:coordenada',
-                  './u:meta/u:coordenada']
-        coordenadas = []
-        for xp in xpaths:
-            for c in self.raiz.findall(xp, self.NAMESPACES):
-                coordenadas.append((float(c.get('longitud')),
-                                    float(c.get('latitud')),
-                                    float(c.get('altitud'))))
-
-        acumulada = [0.0]
-        for anterior, actual in zip(coordenadas, coordenadas[1:]):
-            acumulada.append(acumulada[-1] + self._haversine(anterior, actual))
-
-        factor = self.getLongitudKm() / acumulada[-1] if acumulada[-1] > 0 else 1.0
-        return [(d * factor, c[2]) for d, c in zip(acumulada, coordenadas)]
+        perfil = []
+        origen = self.raiz.find('./u:origen/u:coordenada', self.NAMESPACES)
+        perfil.append((0.0, float(origen.get('altitud'))))
+        for punto in self.raiz.findall('./u:puntos/u:punto', self.NAMESPACES):
+            coordenada = punto.find('./u:coordenada', self.NAMESPACES)
+            perfil.append((float(punto.get('distancia')), float(coordenada.get('altitud'))))
+        meta = self.raiz.find('./u:meta/u:coordenada', self.NAMESPACES)
+        perfil.append((self.getLongitudKm(), float(meta.get('altitud'))))
+        return perfil
 
     def getHitos(self):
 
@@ -142,6 +129,7 @@ class Altimetria(object):
 
 
     ANCHO, ALTO = 1100, 700
+    ANCHO_VISUAL = 640
     MARGEN_IZQ, MARGEN_DER, MARGEN_SUP, MARGEN_INF = 80, 40, 70, 330
     FUENTE = 'Arial, Helvetica, sans-serif'
 
@@ -156,7 +144,7 @@ class Altimetria(object):
         self.etapa = etapa
         self.perfil = etapa.getPerfil()
         self.hitos = etapa.getHitos()
-        self.svg = Svg(self.ANCHO, self.ALTO)
+        self.svg = Svg(self.ANCHO, self.ALTO, self.ANCHO_VISUAL)
 
         self.kmTotal = etapa.getLongitudKm()
         self.altMax = math.ceil(max(a for _, a in self.perfil) / 100.0) * 100
