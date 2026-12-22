@@ -44,12 +44,6 @@ section:has(video) {
 }
 
 /* Especificidad: 003 */
-section:has(video) > img {
-    width: 40em;
-    height: auto;
-}
-
-/* Especificidad: 003 */
 section:has(article + article) {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
