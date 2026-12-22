@@ -424,7 +424,7 @@ class GestorBaseDatos
     /* Cada corredor: posicion, dorsal, ciclista, nacionalidad, equipo y tiempo */
     private function obtenerClasificacionEtapaIndividual(mysqli $conexion, int $etapa): array
     {
-        $sentencia = $conexion->prepare($this->leerScriptSQL("consultarClasificacionEtapaIndividual.sql"));
+        $sentencia = $conexion->prepare($this->leerScriptSQL("consultarClasificacionEtapa.sql"));
         try {
             $sentencia->bind_param("i", $etapa);
             $sentencia->execute();
