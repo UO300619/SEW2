@@ -215,6 +215,11 @@ pre {
         max-width: 100%;
     }
 
+    /* Especificidad: 002 */
+    main a {
+        overflow-wrap: anywhere;
+    }
+
     /* Especificidad: 001 */
     textarea {
         box-sizing: border-box;
